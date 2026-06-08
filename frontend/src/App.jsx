@@ -1,9 +1,6 @@
-import Login from "./pages/auth/Login"; // Đường dẫn đến file Login bạn vừa tạo
+import { RouterProvider } from "react-router";
+import { router } from "./routes";
 
-function App() {
-  return (
-    <Login />
-  );
+export default function App() {
+  return <RouterProvider router={router} />;
 }
-
-export default App;
