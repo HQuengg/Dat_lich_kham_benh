@@ -1,7 +1,25 @@
 export function AuthLayout({ children }) {
   return (
     <div className="min-h-screen bg-gray-50 flex">
-      {/* Left Column - Form */}
+      {/* Left Column - Image (Đã chuyển qua bên trái) */}
+      <div className="hidden lg:block relative w-0 flex-1">
+        <img
+          className="absolute inset-0 h-full w-full object-cover"
+          src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwZG9jdG9yJTIwaG9zcGl0YWx8ZW58MXx8fHwxNzgwMzkyNDc5fDA&ixlib=rb-4.1.0&q=80&w=1080"
+          alt="Medical professional with patient"
+        />
+        <div className="absolute inset-0 bg-emerald-900/40 mix-blend-multiply" />
+        {/* Đã cập nhật bg-linear-to-t theo cảnh báo số 3 */}
+        <div className="absolute inset-0 bg-linear-to-t from-emerald-900/80 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 p-12 text-white">
+          <h2 className="text-3xl font-bold mb-4">Chăm sóc sức khỏe toàn diện</h2>
+          <p className="text-emerald-50 text-lg max-w-lg">
+            Nền tảng y tế số giúp bạn kết nối với bác sĩ hàng đầu và quản lý hồ sơ sức khỏe một cách an toàn, bảo mật.
+          </p>
+        </div>
+      </div>
+
+      {/* Right Column - Form (Đã chuyển qua bên phải) */}
       <div className="flex-1 flex flex-col justify-center px-4 sm:px-6 lg:px-20 xl:px-24">
         <div className="mx-auto w-full max-w-sm lg:w-96">
           <div className="flex items-center gap-2 mb-8">
@@ -24,24 +42,6 @@ export function AuthLayout({ children }) {
             <span className="text-xl font-bold text-gray-900">MediCare</span>
           </div>
           {children}
-        </div>
-      </div>
-
-      {/* Right Column - Image */}
-      <div className="hidden lg:block relative w-0 flex-1">
-        <img
-          className="absolute inset-0 h-full w-full object-cover"
-          src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwZG9jdG9yJTIwaG9zcGl0YWx8ZW58MXx8fHwxNzgwMzkyNDc5fDA&ixlib=rb-4.1.0&q=80&w=1080"
-          alt="Medical professional with patient"
-        />
-        <div className="absolute inset-0 bg-emerald-900/40 mix-blend-multiply" />
-        {/* Đã cập nhật bg-linear-to-t theo cảnh báo số 3 */}
-        <div className="absolute inset-0 bg-linear-to-t from-emerald-900/80 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 p-12 text-white">
-          <h2 className="text-3xl font-bold mb-4">Chăm sóc sức khỏe toàn diện</h2>
-          <p className="text-emerald-50 text-lg max-w-lg">
-            Nền tảng y tế số giúp bạn kết nối với bác sĩ hàng đầu và quản lý hồ sơ sức khỏe một cách an toàn, bảo mật.
-          </p>
         </div>
       </div>
     </div>

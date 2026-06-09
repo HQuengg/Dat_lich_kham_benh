@@ -93,12 +93,12 @@ export function Login() {
             </div>
 
             <div className="text-sm leading-6">
-              <a
-                href="#"
+              <Link
+                to="/forgotpassword"
                 className="font-semibold text-emerald-600 hover:text-emerald-500"
               >
                 Quên mật khẩu?
-              </a>
+              </Link>
             </div>
           </div>
 
