@@ -4,6 +4,8 @@ require('dotenv').config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
+const authRoutes = require('./routes/auth.route')
+
 
 // Cấu hình Middleware
 app.use(cors()); // Cho phép Frontend kết nối
@@ -14,6 +16,7 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/', (req, res) => {
     res.json({ message: "Chào mừng bạn đến với API Hệ thống đặt lịch khám bệnh!" });
 });
+app.use('/api/auth/', authRoutes)
 
 // Khởi chạy Server
 app.listen(PORT, () => {
